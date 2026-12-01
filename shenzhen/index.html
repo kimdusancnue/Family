@@ -4,11 +4,11 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <meta name="theme-color" content="#B85C38">
-<title>2027 선전 6박 7일 가족 여행 · 일정표</title>
-<meta name="description" content="2027년 1월 15일~21일 선전 6박 7일 가족 여행 일정표 (성인 2 · 아이 1). 마카오·홍콩 당일치기 포함.">
+<title>2027 선전·칭다오 7박 8일 가족 여행 · 일정표</title>
+<meta name="description" content="2027년 1월 14일~21일 선전·칭다오 7박 8일 가족 여행 일정표 (성인 2 · 아이 1). 칭다오 환승 1박, 마카오·홍콩 당일치기, 예상 경비 포함.">
 <meta name="robots" content="noindex,nofollow">
-<meta property="og:title" content="2027 선전 6박 7일 가족 여행 · 일정표">
-<meta property="og:description" content="2027.01.15 금 ~ 01.21 목 · 성인 2 · 아이 1 · 마카오·홍콩 당일치기">
+<meta property="og:title" content="2027 선전·칭다오 7박 8일 가족 여행 · 일정표">
+<meta property="og:description" content="2027.01.14 목 ~ 01.21 목 · 성인 2 · 아이 1 · 칭다오 환승 1박 · 마카오·홍콩 당일치기">
 <meta property="og:type" content="website">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect width='100' height='100' rx='24' fill='%23B85C38'/%3E%3Ctext x='50' y='68' font-size='52' text-anchor='middle' fill='%23FFF6EC' font-family='sans-serif'%3ESZ%3C/text%3E%3C/svg%3E">
 <style>
@@ -81,6 +81,8 @@
   .stay .txt span{font-size:12.5px;color:var(--ink-mute)}
   .stay .nights{font-size:12px;font-weight:700;color:var(--teal);white-space:nowrap}
   .stay:last-of-type .nights{color:var(--terra)}
+  .stay.free .n{background:var(--gold)}
+  .stay.free .nights{color:#8A6A1F}
   .summary .foot{
     margin-top:12px;padding-top:12px;border-top:1px dashed var(--line);
     display:flex;flex-wrap:wrap;gap:6px
@@ -192,6 +194,25 @@
   .tips ul{margin:8px 0 0;padding-left:17px}
   .tips li{margin:4px 0}
 
+  /* ---------- BUDGET ---------- */
+  .budget{padding:0;overflow:hidden}
+  .budget .stack{display:flex;gap:3px;padding:14px 16px 4px}
+  .budget .stack i{display:block;height:7px;border-radius:4px}
+  .brow{display:flex;align-items:flex-start;gap:12px;padding:13px 16px;border-bottom:1px dashed var(--line)}
+  .brow:last-of-type{border-bottom:0}
+  .brow .bl{flex:1;min-width:0}
+  .brow .bl b{display:block;font-size:14px;font-weight:700;letter-spacing:-.02em}
+  .brow .bl b i{display:inline-block;width:8px;height:8px;border-radius:3px;margin-right:6px;vertical-align:1px}
+  .brow .bl span{display:block;font-size:12px;color:var(--ink-mute);margin-top:3px;line-height:1.45}
+  .brow .amt{font-size:14.5px;font-weight:800;white-space:nowrap;font-variant-numeric:tabular-nums;letter-spacing:-.02em;padding-top:1px}
+  .budget .note{margin:0;padding:11px 16px 14px;font-size:11.5px;color:var(--ink-mute);line-height:1.6;border-top:1px dashed var(--line);background:var(--cream-2)}
+  .total{margin-top:10px;padding:18px;border-radius:var(--radius);background:linear-gradient(140deg,#3B2D23 0%,#2B2622 55%,#4A3728 100%);color:#FFF8F0;box-shadow:var(--shadow)}
+  .total .lbl{font-size:11px;font-weight:800;letter-spacing:.14em;color:#E9C9A8;text-transform:uppercase}
+  .total .sum{margin-top:7px;font-size:25px;font-weight:800;letter-spacing:-.035em;line-height:1.2}
+  .total .per{margin-top:6px;font-size:12.5px;color:rgba(255,248,240,.78)}
+  .total .shares{display:flex;gap:3px;margin-top:14px;opacity:.9}
+  .total .shares i{display:block;height:5px;border-radius:3px}
+
   footer{margin:34px 0 0;text-align:center;font-size:11.5px;color:var(--ink-mute);line-height:1.7}
   footer .dot{display:inline-block;margin:0 6px;opacity:.5}
 
@@ -226,10 +247,11 @@
       <div class="dday" id="dday">D-day</div>
     </div>
     <p class="eyebrow">2027 · 가족 여행 일정표</p>
-    <h1><span class="sz">선전</span> <span class="thin">6박 7일</span></h1>
-    <p class="dates"><b>2027.01.15 금</b> — <b>01.21 목</b></p>
+    <h1><span class="sz">선전</span> <span class="thin">7박 8일</span></h1>
+    <p class="dates"><b>2027.01.14 목</b> — <b>01.21 목</b></p>
     <div class="chips">
       <span class="chip hot">성인 2 · 아이 1</span>
+      <span class="chip">칭다오 환승 1박 무료</span>
       <span class="chip">마카오 당일치기</span>
       <span class="chip">홍콩 당일치기</span>
       <span class="chip">난산 → 푸톈</span>
@@ -238,6 +260,11 @@
 
   <section class="card summary" aria-label="여행 요약">
     <h2>숙소</h2>
+    <div class="stay free">
+      <span class="n">환승</span>
+      <div class="txt"><b>칭다오 공항 무료 환승 숙소</b><span>1/14(목) → 1/15(금) · 공항까지 실내 통로 도보 10~15분</span></div>
+      <span class="nights">1박</span>
+    </div>
     <div class="stay">
       <span class="n">전반</span>
       <div class="txt"><b>더블트리 바이 힐튼 선전 난산</b><span>1/15(금) → 1/18(월)</span></div>
@@ -256,7 +283,8 @@
   </section>
 
   <nav class="daybar" id="daybar" role="tablist" aria-label="일자 선택">
-    <button role="tab" data-day="1" aria-selected="true" aria-controls="day-1">Day 1<small>1/15 금</small></button>
+    <button role="tab" data-day="0" aria-selected="true" aria-controls="day-0">Day 0<small>1/14 목</small></button>
+    <button role="tab" data-day="1" aria-selected="false" aria-controls="day-1">Day 1<small>1/15 금</small></button>
     <button role="tab" data-day="2" aria-selected="false" aria-controls="day-2">Day 2<small>1/16 토</small></button>
     <button role="tab" data-day="3" aria-selected="false" aria-controls="day-3">Day 3<small>1/17 일</small></button>
     <button role="tab" data-day="4" aria-selected="false" aria-controls="day-4">Day 4<small>1/18 월</small></button>
@@ -267,14 +295,93 @@
 
   <main id="days">
 
-    <!-- DAY 1 -->
-    <section class="day is-on" id="day-1" data-day="1" role="tabpanel" aria-label="Day 1 1월 15일 금요일">
+    <!-- DAY 0 · 칭다오 환승 1박 -->
+    <section class="day is-on" id="day-0" data-day="0" role="tabpanel" aria-label="Day 0 1월 14일 목요일">
       <div class="day-head">
-        <div class="kicker">Day 1 · 1/15 금</div>
-        <h2>도착 그리고 난산의 첫 저녁</h2>
-        <p class="sub">바오안 공항 → 난산 체크인 → OCT 산책 → 금수중화 야간 쇼</p>
+        <div class="kicker">Day 0 · 1/14 목</div>
+        <h2>칭다오 환승, 첫 밤</h2>
+        <p class="sub">인천 14:00 출발 → 칭다오 14:40 도착 → 공항 무료 환승 숙소 1박</p>
       </div>
       <ol class="timeline">
+        <li class="slot">
+          <div class="t">11:30</div>
+          <div class="rail"><i></i></div>
+          <div class="panel">
+            <h3>인천국제공항 도착 · 출국 수속</h3>
+            <p>14:00 비행이라 2시간 30분 여유 · 점심은 공항에서 먹고 들어가기</p>
+            <div class="extras"><span>여권 3인</span><span>보조배터리는 기내 가방</span></div>
+          </div>
+        </li>
+        <li class="leg air"><div></div><div class="rail"></div><div><span class="badge">✈️ 14:00 인천 → 칭다오</span></div></li>
+        <li class="slot">
+          <div class="t">14:00<br><span style="font-weight:600;color:var(--ink-mute)">14:40</span></div>
+          <div class="rail"><i></i></div>
+          <div class="panel">
+            <h3>인천 → 칭다오 (약 1시간 40분)</h3>
+            <p>도착 시각은 현지 기준 · 칭다오는 한국보다 1시간 느립니다</p>
+            <div class="extras"><span>시차 -1시간</span><span>기내에서 입국 준비</span></div>
+          </div>
+        </li>
+        <li class="leg walk"><div></div><div class="rail"></div><div><span class="badge">🚶 실내 통로 도보 10~15분</span></div></li>
+        <li class="slot hi">
+          <div class="t">14:40<br><span style="font-weight:600;color:var(--ink-mute)">16:00</span></div>
+          <div class="rail"><i></i></div>
+          <div class="panel">
+            <h3>입국 · 무료 환승 숙소 체크인</h3>
+            <p>환승 데스크에서 무료 숙소 확인 후, 공항과 이어진 실내 통로로 호텔 이동</p>
+            <div class="extras"><span>1박 무료</span><span>공항 도보 10~15분</span><span>여권 제시</span></div>
+          </div>
+        </li>
+        <li class="leg"><div></div><div class="rail"></div><div><span class="badge">🚕 디디 편도 45~55분</span></div></li>
+        <li class="slot">
+          <div class="t">16:30<br><span style="font-weight:600;color:var(--ink-mute)">21:00</span></div>
+          <div class="rail"><i></i></div>
+          <div class="panel">
+            <h3>(선택) 칭다오 시내 저녁 · 5·4광장 야경</h3>
+            <p>체력이 남으면 5·4광장·잔교 야경까지 가볍게 · 추우면 호텔 근처에서 저녁만</p>
+            <div class="extras"><span>선택 일정</span><span>패딩·내복 필수</span><span>영하권</span></div>
+          </div>
+        </li>
+        <li class="leg"><div></div><div class="rail"></div><div><span class="badge">🚕 호텔까지 45~55분</span></div></li>
+        <li class="slot">
+          <div class="t">21:00<br><span style="font-weight:600;color:var(--ink-mute)">21:40</span></div>
+          <div class="rail"><i></i></div>
+          <div class="panel">
+            <h3>호텔 복귀 · 취침</h3>
+            <p>내일 07:00 체크아웃 · 09:00 선전행이라 일찍 자기</p>
+          </div>
+        </li>
+      </ol>
+    </section>
+
+    <!-- DAY 1 -->
+    <section class="day" id="day-1" data-day="1" role="tabpanel" aria-label="Day 1 1월 15일 금요일">
+      <div class="day-head">
+        <div class="kicker">Day 1 · 1/15 금</div>
+        <h2>칭다오를 떠나 선전으로</h2>
+        <p class="sub">09:00 칭다오 출발 → 12:30 선전 도착 → 난산 체크인 → OCT 산책 → 금수중화 야간 쇼</p>
+      </div>
+      <ol class="timeline">
+        <li class="slot">
+          <div class="t">07:00</div>
+          <div class="rail"><i></i></div>
+          <div class="panel">
+            <h3>환승 숙소 체크아웃 · 칭다오 공항 이동</h3>
+            <p>실내 통로 도보 10~15분 · 탑승 수속은 국내선이라 금방 끝남</p>
+            <div class="extras"><span>09:00 비행</span><span>패딩 입고 이동</span></div>
+          </div>
+        </li>
+        <li class="leg air"><div></div><div class="rail"></div><div><span class="badge">✈️ 09:00 칭다오 → 선전</span></div></li>
+        <li class="slot">
+          <div class="t">09:00<br><span style="font-weight:600;color:var(--ink-mute)">12:30</span></div>
+          <div class="rail"><i></i></div>
+          <div class="panel">
+            <h3>칭다오 → 선전 (약 3시간 30분)</h3>
+            <p>같은 시간대라 시차 없음 · 내리기 전에 겉옷 정리, 선전은 15℃ 안팎</p>
+            <div class="extras"><span>기내식 여부 확인</span><span>12:30 바오안 공항 도착</span></div>
+          </div>
+        </li>
+        <li class="leg air"><div></div><div class="rail"></div><div><span class="badge">🛬 12:30 선전 도착</span></div></li>
         <li class="slot hi">
           <div class="t">12:30</div>
           <div class="rail"><i></i></div>
@@ -611,7 +718,7 @@
       <div class="day-head">
         <div class="kicker">Day 7 · 1/21 목</div>
         <h2>귀국</h2>
-        <p class="sub">푸톈 힐튼 체크아웃 → 바오안 공항 → 12:40 출국</p>
+        <p class="sub">바오안 공항 → 12:40 인천 직항 → 17:00 인천 도착</p>
       </div>
       <ol class="timeline">
         <li class="slot">
@@ -619,26 +726,36 @@
           <div class="rail"><i></i></div>
           <div class="panel">
             <h3>푸톈 힐튼 체크아웃 · 출발</h3>
-            <p>짐 미리 내려두고 조식은 7시대에</p>
+            <p>짐은 전날 밤에 미리 내려두고 조식은 7시대에</p>
           </div>
         </li>
         <li class="leg"><div></div><div class="rail"></div><div><span class="badge">🚕 디디 약 45분</span></div></li>
-        <li class="slot hi">
-          <div class="t">09:00<br><span style="font-weight:600;color:var(--ink-mute)">09:45</span></div>
+        <li class="slot">
+          <div class="t">09:45<br><span style="font-weight:600;color:var(--ink-mute)">11:30</span></div>
           <div class="rail"><i></i></div>
           <div class="panel">
             <h3>선전 바오안 공항 도착</h3>
-            <p>체크인·출국 수속 · 면세점</p>
-            <div class="extras"><span>12:40 출국</span><span>칭다오 경유</span></div>
+            <p>체크인·출국 수속 · 면세점 · 12:40 인천 직항</p>
+            <div class="extras"><span>직항 3시간 20분</span><span>면세는 수속 뒤에</span></div>
           </div>
         </li>
-        <li class="leg air"><div></div><div class="rail"></div><div><span class="badge">✈️ 12:40 귀국편</span></div></li>
-        <li class="slot">
-          <div class="t">12:40</div>
+        <li class="leg air"><div></div><div class="rail"></div><div><span class="badge">✈️ 12:40 선전 → 인천</span></div></li>
+        <li class="slot hi">
+          <div class="t">12:40<br><span style="font-weight:600;color:var(--ink-mute)">17:00</span></div>
           <div class="rail"><i></i></div>
           <div class="panel">
-            <h3>귀국</h3>
-            <p>경유지(칭다오)는 춥습니다 · 환승용 겉옷은 기내 가방에</p>
+            <h3>선전 → 인천 직항 (약 3시간 20분)</h3>
+            <p>시차 +1시간 · 도착 시각은 한국 기준입니다</p>
+            <div class="extras"><span>칭다오 경유 없음</span><span>17:00 인천 도착</span></div>
+          </div>
+        </li>
+        <li class="leg"><div></div><div class="rail"></div><div><span class="badge">🛬 17:00 인천국제공항</span></div></li>
+        <li class="slot">
+          <div class="t">17:00<br><span style="font-weight:600;color:var(--ink-mute)">18:00</span></div>
+          <div class="rail"><i></i></div>
+          <div class="panel">
+            <h3>인천국제공항 도착 · 귀가</h3>
+            <p>수하물 찾고 공항철도·리무진으로 · 집에 저녁시간에 닿습니다</p>
           </div>
         </li>
       </ol>
@@ -709,6 +826,11 @@
 
       <h3>출발 전</h3>
       <label class="check">
+        <input type="checkbox" data-k="c16">
+        <div class="ct"><b>칭다오 무료 환승 숙소 신청 (1/14 1박)</b><span>숙박 30일 전인 12/15 창 오픈 · 환승 데스크에서 확인</span></div>
+        <span class="due">12/15</span>
+      </label>
+      <label class="check">
         <input type="checkbox" data-k="c7">
         <div class="ct"><b>여권 유효기간 6개월 이상 확인</b><span>가족 3인 모두 · 아이 여권 포함</span></div>
       </label>
@@ -735,7 +857,7 @@
       </label>
       <label class="check">
         <input type="checkbox" data-k="c13">
-        <div class="ct"><b>칭다오 경유 구간 한파 대비</b><span>다운패딩·히트텍은 압축팩에 · 기내 가방에 겉옷</span></div>
+        <div class="ct"><b>칭다오 1박 한파 대비</b><span>다운패딩·히트텍은 압축팩에 · 선전에 내리면 벗어 둘 겉옷</span></div>
       </label>
       <label class="check">
         <input type="checkbox" data-k="c14">
@@ -749,6 +871,52 @@
     <button class="reset" type="button" id="reset">체크 초기화</button>
   </section>
 
+  <section class="section" aria-label="예상 경비 예산">
+    <h2>예상 경비 예산</h2>
+    <div class="card budget">
+      <div class="stack" aria-hidden="true">
+        <i style="flex:110;background:#B85C38"></i>
+        <i style="flex:113;background:#2F6E6A"></i>
+        <i style="flex:54;background:#C79A45"></i>
+        <i style="flex:31;background:#8E7CC3"></i>
+        <i style="flex:80;background:#E0A17A"></i>
+      </div>
+      <div class="brow">
+        <div class="bl"><b><i style="background:#B85C38"></i>항공권</b><span>성인 2 · 아이 1 왕복 (인천→칭다오→선전 / 선전→인천 직항)</span></div>
+        <div class="amt">110만 원</div>
+      </div>
+      <div class="brow">
+        <div class="bl"><b><i style="background:#2F6E6A"></i>숙소</b><span>칭다오 환승 1박 무료 + 선전 6박(난산 3 · 푸톈 3) · 조식 6일 포함</span></div>
+        <div class="amt">약 113만 원</div>
+      </div>
+      <div class="brow">
+        <div class="bl"><b><i style="background:#C79A45"></i>현지 교통</b><span>마카오 페리 · 홍콩 고속철 · 디디 · 지하철 · 칭다오 시내 이동</span></div>
+        <div class="amt">50~58만 원</div>
+      </div>
+      <div class="brow">
+        <div class="bl"><b><i style="background:#8E7CC3"></i>입장 · 체험</b><span>금수중화 야간권 · 자연사박물관 · 과학기술관 · 탕취안</span></div>
+        <div class="amt">28~35만 원</div>
+      </div>
+      <div class="brow">
+        <div class="bl"><b><i style="background:#E0A17A"></i>식비 · 간식</b><span>칭다오 하루 + 선전 · 홍콩 · 마카오 7일 (조식 6일 제외)</span></div>
+        <div class="amt">70~90만 원</div>
+      </div>
+      <p class="note">쇼핑 · 면세 · 여행자보험은 빼 금액입니다. 1위안 ≈ 200원 · 1홍콩달러 ≈ 180원 기준이라 환율과 현지 물가에 따라 조금 달라질 수 있어요. 칭다오 숙소가 무료라 같은 8일에서 1박 값이 그대로 빠졌습니다.</p>
+    </div>
+    <div class="total">
+      <div class="lbl">예상 총 경비 · 쇼핑 제외</div>
+      <div class="sum">약 375만 ~ 405만 원</div>
+      <div class="per">3인 기준 · 1인당 약 125만 ~ 135만 원</div>
+      <div class="shares" aria-hidden="true">
+        <i style="flex:110;background:#B85C38"></i>
+        <i style="flex:113;background:#2F6E6A"></i>
+        <i style="flex:54;background:#C79A45"></i>
+        <i style="flex:31;background:#8E7CC3"></i>
+        <i style="flex:80;background:#E0A17A"></i>
+      </div>
+    </div>
+  </section>
+
   <section class="section" aria-label="여행 팁">
     <h2>알아두면 좋은 것</h2>
     <div class="card tips">
@@ -756,15 +924,16 @@
         <li><b>이동은 디디(디디추싱) 중심.</b> 렌트카는 한국 면허로 운전할 수 없어 비추천. 알리페이 안에서 디디를 부르면 결제까지 한 번에 됩니다.</li>
         <li><b>마카오 귀환은 20:00 타이파 막배가 핵심.</b> 이 배를 놓치면 육로로 돌아야 해 1.5~2시간 더 걸립니다.</li>
         <li><b>월요일 휴관 주의.</b> 자연사박물관·과학기술관 모두 월요일 휴관이라 일요일(1/17)과 수요일(1/20)로 배치했습니다.</li>
-        <li><b>1월 날씨는 낮 19~20℃, 밤 12℃ 수준.</b> 따뜻한 날은 25℃까지 오르니 겹쳐 입는 옷이 답입니다.</li>
+        <li><b>1월 날씨는 선전 낮 19~20℃·밤 12℃, 칭다오는 영하권.</b> 선전은 겹쳐 입는 옷이 답이고, 1/14 칭다오 하루는 다운패딩·내복으로 버틴 뒤 15일 선전에 도착하면 벗으시면 됩니다.</li>
+        <li><b>칭다오 무료 환승 숙소는 30일 전부터.</b> 1/14 숙박분은 12/15에 신청 창이 열립니다. 공항과 실내 통로로 이어져 밤늦게 도착해도 부담이 없고, 조식은 없으니 공항이나 시내에서 저녁·아침을 챙기세요.</li>
         <li><b>조식은 두 숙소 모두 성인 2인 무료.</b> 아이 조식은 키 기준(120cm 미만 무료)이라 체크인 때 확인하세요.</li>
       </ul>
     </div>
   </section>
 
   <footer>
-    2027 선전 6박 7일 가족 여행 <span class="dot">·</span> 가족 공유용 일정표<br>
-    예약번호·연락처 등 개인 정보는 담지 않았습니다.
+    2027 선전 6박 + 칭다오 1박 · 7박 8일 가족 여행 <span class="dot">·</span> 가족 공유용 일정표<br>
+    예약번호·연락처·항공편명 등 개인 정보는 담지 않았습니다.
   </footer>
 </div>
 
@@ -798,7 +967,7 @@
     if(history.replaceState){ history.replaceState(null, '', '#day-' + b.dataset.day); }
   });
 
-  var initial = (location.hash.match(/day-([1-7])/) || [])[1];
+  var initial = (location.hash.match(/day-([0-7])/) || [])[1];
   if(initial){ show(initial, false); }
   // ---- checklist persistence ----
   var KEY = 'sz2027-check-v1';
@@ -821,15 +990,15 @@
 
   // ---- d-day ----
   var el = document.getElementById('dday');
-  var start = Date.UTC(2027, 0, 15, 3, 30); // 2027-01-15 12:30 KST
-  var end   = Date.UTC(2027, 0, 21, 3, 40); // 2027-01-21 12:40 KST
+  var start = Date.UTC(2027, 0, 14, 5, 0); // 2027-01-14 14:00 KST 인천 출발
+  var end   = Date.UTC(2027, 0, 21, 8, 0); // 2027-01-21 17:00 KST 인천 도착
   var now = Date.now();
   var dayMs = 86400000;
   if(now >= end){
     el.textContent = '여행 완료';
   } else if(now >= start){
     var d = Math.floor((now - start) / dayMs) + 1;
-    el.textContent = '여행 중 · Day ' + Math.min(d, 7);
+    el.textContent = '여행 중 · ' + Math.min(d, 8) + '일차';
   } else {
     var left = Math.ceil((start - now) / dayMs);
     el.textContent = 'D-' + left;
