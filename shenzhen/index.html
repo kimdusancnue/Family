@@ -109,7 +109,7 @@
   .daybar button[aria-selected="true"] small{color:rgba(255,248,240,.72)}
 
   /* ---------- DAY ---------- */
-  .day{display:none;animation:fade .28s ease}
+  .day{display:none;animation:fade .28s ease;scroll-margin-top:70px}
   .day.is-on{display:block}
   @keyframes fade{from{opacity:0;transform:translateY(6px)}to{opacity:1;transform:none}}
   .day-head{margin:2px 4px 16px}
@@ -775,7 +775,7 @@
   var buttons = Array.prototype.slice.call(bar.querySelectorAll('button'));
   var days = Array.prototype.slice.call(document.querySelectorAll('.day'));
 
-  function show(n, scroll){
+  function show(n, scroll, instant){
     days.forEach(function(d){ d.classList.toggle('is-on', d.dataset.day === String(n)); });
     buttons.forEach(function(b){
       var on = b.dataset.day === String(n);
@@ -783,8 +783,11 @@
       if(on){ b.scrollIntoView({block:'nearest', inline:'center', behavior:'smooth'}); }
     });
     if(scroll){
-      var y = bar.getBoundingClientRect().top + window.pageYOffset - 4;
-      window.scrollTo({top: Math.max(0, y - 8), behavior:'smooth'});
+      var active = document.querySelector('.day.is-on');
+      if(!active) return;
+      var head = active.querySelector('.day-head') || active;
+      var y = head.getBoundingClientRect().top + window.pageYOffset - bar.offsetHeight - 10;
+      window.scrollTo({top: Math.max(0, y), behavior: instant ? 'auto' : 'smooth'});
     }
   }
 
@@ -797,7 +800,6 @@
 
   var initial = (location.hash.match(/day-([1-7])/) || [])[1];
   if(initial){ show(initial, false); }
-
   // ---- checklist persistence ----
   var KEY = 'sz2027-check-v1';
   var saved = {};
